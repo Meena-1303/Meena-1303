@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Meenakshi.S</h1>
-<h3 align="center">Computer Science Student | Exploring Software Development, AI</h3>
+<h3 align="center">Information Science Student | Exploring Software Development, AI</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=meena-1303&label=Profile%20views&color=0e75b6&style=flat" alt="meena-1303" /> </p>
 
