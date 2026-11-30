@@ -5,9 +5,9 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=meena-1303" alt="meena-1303" /></a> </p>
 
-- 🔭 I’m currently working on **Expense Tracker Web Application**
+- 🔭 I’m currently working on **Driver Drowsiness Detection**
 
-- 🌱 I’m currently learning **React JS,Node**
+- 🌱 I’m currently learning **AI models**
 
 - 📫 How to reach me **meenakshi13032006@gmail.com**
 
